@@ -1,0 +1,20 @@
+body{
+    margin: 0;
+}
+.content{
+    background-color: rgb(230, 226, 226);
+    color: rgb(52, 52, 120);
+    padding:50px 50px
+}
+.footer{
+    background-color: rgb(99, 99, 147);
+    color:white;
+    text-align:center;
+    padding:50px 50px;
+}
+.abc{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+    margin-top:40px;
+}
